@@ -258,6 +258,7 @@ make clean_all                # clean all
 
 - **PTO C++ Programming Guide**: [`docs/programming/pto c++ programming guide.md`](docs/programming/pto%20c++%20programming%20guide.md)
 - **End-to-end Workflow**: [`docs/workflow/operator_to_chip_execution_flow.md`](docs/workflow/operator_to_chip_execution_flow.md)
+- **PTO-C CPU-SIM Validation Harness**: [`docs/ptoc_cpu_sim.md`](docs/ptoc_cpu_sim.md) (`tools/ptoc_cpu_sim/`)
 - **Per-operator README**: see `benchmark/one-level-arch/kernels/<operator>/README.md`
 - **Microbenchmark**: [`microbenchmark/README.md`](microbenchmark/README.md)
 - **TileOP-API Reference**: [Linx-TileOP-API tileop-usage docs](https://github.com/LinxISA/Linx-TileOP-API/tree/linx/docs/tileop-usage)
